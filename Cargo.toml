@@ -1,0 +1,44 @@
+[package]
+name = "diffscan"
+version = "0.1.0"
+edition = "2024"
+authors = ["Muhammad Fiaz <contact@muhammadfiaz.com>"]
+description = "Fast cross-platform file comparison, duplicate detection, similarity analysis, integrity verification, and folder comparison"
+license = "MIT"
+repository = "https://github.com/muhammad-fiaz/diffscan"
+
+[lib]
+name = "diffscan"
+path = "src/lib.rs"
+
+[[bin]]
+name = "diffscan"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.6", features = ["derive", "cargo"] }
+rayon = "1.12"
+walkdir = "2.5"
+blake3 = "1.8"
+sha2 = "0.11"
+sha1 = "0.11"
+md5 = "0.8"
+crc32fast = "1.5"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+csv = "1.4"
+quick-xml = { version = "0.40", features = ["serialize"] }
+toml = "1.1"
+rusqlite = { version = "0.40", features = ["bundled"] }
+indicatif = { version = "0.18", features = ["rayon"] }
+anyhow = "1.0"
+thiserror = "2.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+chrono = { version = "0.4", features = ["serde"] }
+mime_guess = "2.0"
+sysinfo = "0.39"
+
+[dev-dependencies]
+tempfile = "3.27"
+
