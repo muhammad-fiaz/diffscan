@@ -1,4 +1,4 @@
-//! High-performance cryptographic and hashing engines for DiffScan.
+//! Rust-powered cryptographic and hashing engines for DiffScan.
 //!
 //! Supports simultaneous generation of multiple hash checksums (BLAKE3, SHA-2, SHA-1, MD5, CRC32)
 //! using single-pass streaming with O(1) memory footprint.

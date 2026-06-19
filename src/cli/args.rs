@@ -8,7 +8,7 @@ use std::path::PathBuf;
 #[command(
     name = "diffscan",
     version,
-    about = "High-performance cross-platform file analysis utility"
+    about = "Rust-powered cross-platform file analysis utility"
 )]
 pub struct Cli {
     #[arg(short, long, global = true, help = "Run scanner recursively")]

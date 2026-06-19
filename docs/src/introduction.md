@@ -1,6 +1,6 @@
 # Introduction to DiffScan
 
-**DiffScan** is a production-grade, highly parallel systems utility and library written in Rust. It is optimized to index, compare, and cluster millions of files over enterprise-scale datasets. Using non-blocking, parallel I/O and streaming digest calculation, DiffScan prevents memory exhaustion when processing very large files.
+**DiffScan** is a Rust-powered, highly parallel systems utility and library written in Rust. It is optimized to index, compare, and cluster millions of files over enterprise-scale datasets. Using non-blocking, parallel I/O and streaming digest calculation, DiffScan prevents memory exhaustion when processing very large files.
 
 ## High-Level Capabilities
 

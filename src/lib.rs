@@ -1,6 +1,6 @@
 //! # DiffScan
 //!
-//! A high-performance, cross-platform file comparison, duplicate detection, similarity analysis,
+//! A Rust-powered, cross-platform file comparison, duplicate detection, similarity analysis,
 //! integrity verification, and folder comparison engine written in Rust.
 //!
 //! Developed to process enterprise-scale datasets (millions of files) efficiently with zero-allocation streaming paths

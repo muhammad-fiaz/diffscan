@@ -1,7 +1,7 @@
 {
   "name": "DiffScan Documentation",
   "short_name": "DiffScan Docs",
-  "description": "High-performance cross-platform file comparison, duplicate detection, and similarity analysis utility in Rust",
+  "description": "Rust-powered cross-platform file comparison, duplicate detection, and similarity analysis utility",
   "start_url": "/diffscan/index.html",
   "display": "standalone",
   "background_color": "#0a0e17",

@@ -16,7 +16,7 @@
 <a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/Sponsor-💖-pink?style=social&logo=github" alt="GitHub Sponsors"></a>
 <a href="https://hits.sh/muhammad-fiaz/diffscan/"><img src="https://hits.sh/muhammad-fiaz/diffscan.svg?label=Visitors&extraCount=0&color=green" alt="Repo Visitors"></a>
 
-<p><em>A fast, high-performance cross-platform file comparison, duplicate detection, similarity analysis, integrity verification, and folder comparison engine.</em></p>
+<p><em>A fast, Rust-powered cross-platform file comparison, duplicate detection, similarity analysis, integrity verification, and folder comparison engine.</em></p>
 
 <b><a href="https://muhammad-fiaz.github.io/DiffScan/">Documentation</a> |
 <a href="https://muhammad-fiaz.github.io/DiffScan/diffscan">API Reference</a> |
@@ -24,7 +24,7 @@
 
 </div>
 
-A production-grade, high-performance cross-platform file comparison, duplicate detection, similarity analysis, integrity verification, and folder comparison engine, designed with a clean, intuitive, and developer-friendly API.
+A Rust-powered, cross-platform file comparison, duplicate detection, similarity analysis, integrity verification, and folder comparison engine, designed with a clean, intuitive, and developer-friendly API.
 
 **⭐️ If you love `DiffScan`, make sure to give it a star! ⭐️**
 
