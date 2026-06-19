@@ -45,11 +45,13 @@ pub fn get_metadata(path: &Path) -> Result<super::PlatformMetadata> {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use tempfile::NamedTempFile;
 
     #[test]
     fn test_windows_metadata_retrieval() {
-        let tmp = NamedTempFile::new().unwrap();
+        let tmp = tempfile::Builder::new()
+            .prefix("diffscan_test")
+            .tempfile()
+            .unwrap();
         let path = tmp.path();
 
         let meta = get_metadata(path).unwrap();

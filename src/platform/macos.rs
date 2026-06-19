@@ -47,11 +47,13 @@ fn format_permissions(mode: u32) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use tempfile::NamedTempFile;
 
     #[test]
     fn test_macos_metadata_retrieval() {
-        let tmp = NamedTempFile::new().unwrap();
+        let tmp = tempfile::Builder::new()
+            .prefix("diffscan_test")
+            .tempfile()
+            .unwrap();
         let path = tmp.path();
 
         let meta = get_metadata(path).unwrap();

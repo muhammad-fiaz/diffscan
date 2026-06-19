@@ -160,12 +160,17 @@ mod tests {
     use super::*;
     use crate::config::ScannerConfig;
     use std::fs;
-    use tempfile::tempdir;
 
     #[test]
     fn test_folder_comparison() {
-        let tmp_old = tempdir().unwrap();
-        let tmp_new = tempdir().unwrap();
+        let tmp_old = tempfile::Builder::new()
+            .prefix("diffscan_test_old")
+            .tempdir()
+            .unwrap();
+        let tmp_new = tempfile::Builder::new()
+            .prefix("diffscan_test_new")
+            .tempdir()
+            .unwrap();
 
         let old_dir = tmp_old.path();
         let new_dir = tmp_new.path();

@@ -60,11 +60,13 @@ pub fn get_platform_metadata(path: &Path) -> Result<PlatformMetadata> {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use tempfile::NamedTempFile;
 
     #[test]
     fn test_platform_metadata_retrieval() {
-        let tmp = NamedTempFile::new().unwrap();
+        let tmp = tempfile::Builder::new()
+            .prefix("diffscan_test")
+            .tempfile()
+            .unwrap();
         let path = tmp.path();
 
         let meta = get_platform_metadata(path).unwrap();

@@ -1,7 +1,6 @@
 [book]
 authors = ["Muhammad Fiaz <contact@muhammadfiaz.com>"]
 language = "en"
-multilingual = false
 src = "src"
 title = "DiffScan Documentation"
 

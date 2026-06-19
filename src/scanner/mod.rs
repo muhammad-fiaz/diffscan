@@ -216,11 +216,13 @@ impl Scanner {
 mod tests {
     use super::*;
     use std::fs;
-    use tempfile::tempdir;
 
     #[test]
     fn test_scanner_filters() {
-        let tmp = tempdir().unwrap();
+        let tmp = tempfile::Builder::new()
+            .prefix("diffscan_test")
+            .tempdir()
+            .unwrap();
         let root = tmp.path();
 
         let path_txt = root.join("test.txt");

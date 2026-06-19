@@ -166,11 +166,13 @@ mod tests {
     use crate::metadata::collect_metadata;
     use crate::scanner::Scanner;
     use std::fs;
-    use tempfile::tempdir;
 
     #[test]
     fn test_scanner_and_duplicate_detection() {
-        let tmp = tempdir().unwrap();
+        let tmp = tempfile::Builder::new()
+            .prefix("diffscan_test")
+            .tempdir()
+            .unwrap();
         let root = tmp.path();
 
         // Create 3 identical files
