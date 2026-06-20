@@ -1,0 +1,57 @@
+name: Help / Support
+description: Ask a question or request assistance with DiffScan
+title: "[HELP] "
+labels: ["question"]
+assignees: []
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to accomplish?
+      description: Describe your use case or what you are trying to configure with DiffScan.
+      placeholder: I'm trying to [...]
+    validations:
+      required: true
+
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is the issue or question?
+      description: Ask your question or describe the difficulty you are experiencing.
+      placeholder: Describe the problem or question.
+    validations:
+      required: true
+
+  - type: textarea
+    id: configuration
+    attributes:
+      label: Your Configuration / Command
+      description: Please share the command you are running or the configuration you are using, if relevant.
+      placeholder: |
+        ```bash
+        diffscan ...
+        ```
+      render: bash
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Add any other context, error messages, or screenshots here.
+      placeholder: |
+        - Error messages
+        - Screenshots
+        - What you've already tried
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      description: Please confirm the following
+      options:
+        - label: I have checked the documentation and existing issues
+          required: true
+        - label: I have included all relevant information above
+          required: true
