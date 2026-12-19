@@ -12,8 +12,6 @@
 <a href="https://github.com/muhammad-fiaz/diffscan/actions/workflows/ci.yml"><img src="https://github.com/muhammad-fiaz/diffscan/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 <img src="https://img.shields.io/badge/platforms-linux%20%7C%20windows%20%7C%20macos-blue" alt="Supported Platforms">
 <a href="https://github.com/muhammad-fiaz/diffscan/releases/latest"><img src="https://img.shields.io/github/v/release/muhammad-fiaz/diffscan?label=Latest%20Release&style=flat-square" alt="Latest Release"></a>
-<a href="https://pay.muhammadfiaz.com"><img src="https://img.shields.io/badge/Sponsor-pay.muhammadfiaz.com-ff69b4?style=flat&logo=heart" alt="Sponsor"></a>
-<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/Sponsor-💖-pink?style=social&logo=github" alt="GitHub Sponsors"></a>
 <a href="https://hits.sh/muhammad-fiaz/diffscan/"><img src="https://hits.sh/muhammad-fiaz/diffscan.svg?label=Visitors&extraCount=0&color=green" alt="Repo Visitors"></a>
 
 <p><em>A fast, Rust-powered cross-platform file comparison, duplicate detection, similarity analysis, integrity verification, and folder comparison engine.</em></p>
@@ -21,12 +19,13 @@
 <b><a href="https://muhammad-fiaz.github.io/DiffScan/">Documentation</a> |
 <a href="https://muhammad-fiaz.github.io/DiffScan/diffscan">API Reference</a> |
 <a href="CONTRIBUTING.md">Contributing</a></b>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 </div>
 
 A Rust-powered, cross-platform file comparison, duplicate detection, similarity analysis, integrity verification, and folder comparison engine, designed with a clean, intuitive, and developer-friendly API.
 
-**⭐️ If you love `DiffScan`, make sure to give it a star! ⭐️**
+** If you love `DiffScan`, make sure to give it a star! **
 
 ---
 
@@ -36,15 +35,15 @@ A Rust-powered, cross-platform file comparison, duplicate detection, similarity 
 - [Prerequisites \& Supported Platforms](#prerequisites--supported-platforms)
 - [Features of DiffScan](#features-of-diffscan)
 - [Installation](#installation)
-  - [Install via Cargo](#install-via-cargo-recommended-cli-installation)
-  - [Build from Source](#build-from-source)
+ - [Install via Cargo](#install-via-cargo-recommended-cli-installation)
+ - [Build from Source](#build-from-source)
 - [Library Usage](#library-usage)
 - [CLI Usage](#cli-usage)
-  - [Direct File Comparison](#direct-file-comparison)
-  - [Folder Comparison](#folder-comparison)
-  - [Duplicate Detection](#duplicate-detection)
-  - [Similarity Scanning](#similarity-scanning)
-  - [Hash Computation](#hash-computation)
+ - [Direct File Comparison](#direct-file-comparison)
+ - [Folder Comparison](#folder-comparison)
+ - [Duplicate Detection](#duplicate-detection)
+ - [Similarity Scanning](#similarity-scanning)
+ - [Hash Computation](#hash-computation)
 - [Configuration](#configuration)
 - [Export Formats](#export-formats)
 - [License](#license)
@@ -125,27 +124,27 @@ use diffscan::hashing::HashAlgorithm;
 use std::path::PathBuf;
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
-    // 1. Initialize scanner with standard configuration
-    let config = ScannerConfig::default();
-    let scanner = Scanner::new(config);
+ // 1. Initialize scanner with standard configuration
+ let config = ScannerConfig::default();
+ let scanner = Scanner::new(config);
 
-    // 2. Scan folders recursively
-    let paths = scanner.scan_paths(&[PathBuf::from("./src")]);
-    println!("Scanned {} files.", paths.len());
+ // 2. Scan folders recursively
+ let paths = scanner.scan_paths(&[PathBuf::from("./src")]);
+ println!("Scanned {} files.", paths.len());
 
-    // 3. Collect metadata
-    let mut file_results: Vec<_> = paths
-        .iter()
-        .filter_map(|p| collect_metadata(p).ok())
-        .collect();
+ // 3. Collect metadata
+ let mut file_results: Vec<_> = paths
+ .iter()
+ .filter_map(|p| collect_metadata(p).ok())
+ .collect();
 
-    // 4. Locate identical duplicate files using BLAKE3
-    let duplicate_groups = find_duplicates(&mut file_results, HashAlgorithm::Blake3, None)?;
-    for (i, group) in duplicate_groups.iter().enumerate() {
-        println!("Duplicate Group #{}: {:?}", i + 1, group);
-    }
+ // 4. Locate identical duplicate files using BLAKE3
+ let duplicate_groups = find_duplicates(&mut file_results, HashAlgorithm::Blake3, None)?;
+ for (i, group) in duplicate_groups.iter().enumerate() {
+ println!("Duplicate Group #{}: {:?}", i + 1, group);
+ }
 
-    Ok(())
+ Ok(())
 }
 ```
 
@@ -224,3 +223,7 @@ diffscan scan --json report.json --html report.html /path/to/scan
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).

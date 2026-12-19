@@ -5,6 +5,7 @@ src = "src"
 title = "DiffScan Documentation"
 
 [output.html]
+site-url = "https://muhammad-fiaz.github.io/diffscan/"
 git-repository-url = "https://github.com/muhammad-fiaz/diffscan"
 default-theme = "navy"
 preferred-dark-theme = "navy"
